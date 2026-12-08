@@ -6,7 +6,7 @@ A free tool that writes LocalBusiness JSON-LD structured data as you fill in a f
 
 ## What it does
 
-- 46 schema.org business types, from Plumber and Dentist to Restaurant and LodgingBusiness
+- 44 schema.org business types, from Plumber and Dentist to Restaurant and LodgingBusiness
 - Address, geo coordinates, phone, email, price range, logo and photo
 - Opening hours per day, or open 24/7
 - Service-area businesses that don't show a street address
